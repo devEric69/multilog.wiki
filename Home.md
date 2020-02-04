@@ -47,6 +47,7 @@ FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents];
         (methValue\@integer)→  .  .  (TChannels; it goes below).  .  .>
         (methExitMethod)→
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents,lwDebug];
+                  .../...
   (methSubEventBetweenEnterAndExitMethods\@boolean)→
                   .../...
                      |
