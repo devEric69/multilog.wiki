@@ -81,7 +81,8 @@ in the file <span class="stabilo_gris">getdescriptionof_sql_exception.inc</span>
 <h3>Here are some screenshots that illustrate the major features:</h3>
 <br>
 
-•<b> IPC </b>(Inter Processes Calls) between between client programs (with ou without GUI, on the left of the image below), and a server program (on the right, which displays the received messages, sent by the above mentioned client applications.
+•<b> IPC </b>(Inter Processes Calls) between between client programs (with ou without GUI, on the left of the image below), and a server program (on the right, which displays the received messages, sent by the above mentioned client applications:
+![multilog_doc/overwiewFiles/simpleViewer.png](https://github.com/devEric69/multilog/blob/master/multilog_doc/overwiewFiles/simpleViewer.png)
 
  
 • the text log is also <b>" thread safe "</b>, and separates the descrition of SQL Exceptions from the others, each group in its own text file:
