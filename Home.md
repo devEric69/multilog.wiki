@@ -1,5 +1,9 @@
 [You can read here, an overview of the features \ modifications in this fork compared to the original one](https://github.com/devEric69/multilog/blob/master/multilog_doc/overwiew.htm): it's basically the same thing as below, repeated differently.
-<br><br><br>
+<br>
+
+***
+
+<br>
 <h1 align="center"> Why another "MultiLog"'s fork? </h1>
 Basically, it's the same as "MultiLog" at 97%.<br>
 <br>
