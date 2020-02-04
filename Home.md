@@ -35,23 +35,22 @@ However, there can be several classification groups for the chosen method: (lwIn
 Beware: a group like (lwInfo, lwWarning, lwError, lwDebug, lwIPC) seems to clever, for me anymay. It's up to you.
 That's all there is to anderstand...
 <pre>
-drawn summary 1:
+<u>drawn summary 1:</u><br>
+<br>
           |
   variation TIntegratedLogger's API calls are writtent in the source.
           .../...
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents];
         (methEnterMethod)→
-        (methValue\@integer)→  .  .  (TChannels; it goes below).  .>
+        (methValue\@integer)→  .  .  (TChannels; it goes below).  .  .>
         (methExitMethod)→
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents,lwDebug];
   (methSubEventBetweenEnterAndExitMethods\@boolean)→
-
-
-
-drawn summary 2:
-
+<br><br>
+<u>drawn summary 2:</u><br>
+<br>
 each message is multiplexed: it is sent by each existing display channel over time,
-on a display medium (TMemo □, TFileText ○,TLogTreeView ▶) where it is displayed:.
+on a display medium (TMemo □, TFileText ○,TLogTreeView ▶) where it is displayed:
 
                                   ------→            ○ + □
                                   |
@@ -62,7 +61,6 @@ on a display medium (TMemo □, TFileText ○,TLogTreeView ▶) where it is disp
                                   ------→            ○
                                   |
                                   ------→            ○ + ▶
-
 </pre>
 
 <br><br><br>
