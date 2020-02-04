@@ -79,7 +79,7 @@ in the file <span class="stabilo_gris">getdescriptionof_sql_exception.inc</span>
 //////////////////////////
 Here are some screenshots that illustrate the major features:
 
-• IPC (Inter Processes Calls):
+• IPC (Inter Processes Calls) between between client programs (with ou without GUI, on the left of the image below), and a server program (on the right, which displays the received messages, sent by the above mentioned client applications.
 
  
 • the text log is also "thread safe", and separates the descrition of SQL Exceptions from the others, each group in its own text file:
