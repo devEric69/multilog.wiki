@@ -29,7 +29,7 @@ Repeated again, MultiLog is a set of methods, to trace a program WITHOUT the met
 <u>prerequisites ❸:</u><br>
 ==> There are only 1 classification groups in TIntegratedLogger: a subgroup, which is a dynamic group \ "set of", which is the filter that lists the ***effectively purposes***, 
 reasons (among all the preceding possible), with each TIntegratedLogger's logging method considered, 
-of why one writes actually and sub-sequentially in the log (FsetFilterDynamic_ofWhatCanBeEffectivelyLogged).<br>
+of why one writes actually and sub-sequentially in the log (see FsetFilterDynamic_ofWhatCanBeEffectivelyLogged field).<br>
 
 <br><br><br>
 <h3>Global explanation:</h3>
