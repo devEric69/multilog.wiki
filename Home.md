@@ -1,64 +1,5 @@
 [You can read here, an overview of the features \ modifications in this fork compared to the original one.](https://github.com/devEric69/multilog/blob/master/multilog_doc/overwiew.htm)
 /////////////////////////
-<style type="text/css">
-
-/* violet très pâle */
-.stabilo_posteriori, .stabilo_violet {
-	font-size:12.0pt;
-	background-color:#ffccff;
-}
-
-.stabilo_jaune {
-	font-size:12.0pt;
-	background-color:#ffff00;
-}
-
-.stabilo_vert {
-	font-size:12.0pt;
-	background-color:#31B404;
-}
-
-.stabilo_sapin {
-	font-size:12.0pt;
-	background-color:teal;
-	color:white;
-}
-
-.stabilo_yellowgreen, .yellow, .jaune {
-	font-size:12.0pt;
-	background-color:#64FE2E;
-}
-
-.stabilo_orange {
-	font-size:12.0pt;
-	background-color:#FFCC00;
-}
-
-.stabilo_rouge {
-	font-size:12.0pt;
-	background-color:#ff0000;
-	color:#ffffff;
-}
-
-.stabilo_bleu {
-	font-size:12.0pt;
-	background-color:#4169E1;
-	color: #ffffff;
-}
-
-.stabilo_bleu_ciel {
-	font-size:12.0pt;
-	background-color:#79F8F8;
-}
-	
-/* gris */
-.stabilo_gris {
-	font-size:12.0pt;
-	background-color:#d3d3d3;
-}	
-
-</style>    
-
 <h1 align="center"> Why another "MultiLog"'s fork? </h1>
 Basically, it's the same as "MultiLog" at 97%.<br>
 <br>
@@ -100,7 +41,7 @@ drawn summary 1:
           .../...
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents];
         (methEnterMethod)→
-        (methValue\@integer)→  .  .  .  .  .  .  .  .  .  .  .  .  .  .  (TChannels; it goes below).  .  .>
+        (methValue\@integer)→  .  .  .  .  .  .  .  (TChannels; it goes below).  .  .>
         (methExitMethod)→
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents,lwDebug];
   (methSubEventBetweenEnterAndExitMethods\@boolean)→
@@ -112,13 +53,13 @@ drawn summary 2:
 each message is multiplexed: it is sent by each existing display channel over time,
 on a display medium (TMemo □, TFileText ○,TLogTreeView ▶) where it is displayed:.
 
-                                     ------→                                                     ○ + □
+                                     ------→                      ○ + □
                                      |
-(TChannels; hereinafter) .  .  .  .  .>(methValue\@integer)--→                                   □
+(TChannels; hereinafter) .  .  .  .  .>(methValue\@integer)--→    □
                                      |
                                      |
                                      |
-                                     ------→                                                     ○
+                                     ------→                      ○
                                      |
                                      ------→                                                     ○ + ▶
 
