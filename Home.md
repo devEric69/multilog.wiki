@@ -77,13 +77,14 @@ in the file <span class="stabilo_gris">getdescriptionof_sql_exception.inc</span>
 <br> 
 • The TFileText medium display is 'thread safe' (in the same way that TMemo was made 'thread safe') with a specialized Semaphore named a Critical section of code.<br>
 
-//////////////////////////
-Here are some screenshots that illustrate the major features:
+<br><br><br>
+<h3>Here are some screenshots that illustrate the major features:</h3>
+<br>
 
-• IPC (Inter Processes Calls) between between client programs (with ou without GUI, on the left of the image below), and a server program (on the right, which displays the received messages, sent by the above mentioned client applications.
+•<b> IPC </b>(Inter Processes Calls) between between client programs (with ou without GUI, on the left of the image below), and a server program (on the right, which displays the received messages, sent by the above mentioned client applications.
 
  
-• the text log is also "thread safe", and separates the descrition of SQL Exceptions from the others, each group in its own text file:
+• the text log is also <b>" thread safe "</b>, and separates the descrition of SQL Exceptions from the others, each group in its own text file:
 ![multilog_doc/overwiewFiles/differenciedLog.png](https://github.com/devEric69/multilog/blob/master/multilog_doc/overwiewFiles/differenciedLog.png)
 
 • added possibility, to see the reasons for each logging: such a log line was added for [lwDebug, lwInfo] reasons; such another line was written for [lwError, lwIPC] reasons; the last one is a simple [lwWarning]; etc.
