@@ -37,15 +37,19 @@ That's all there is to anderstand...
 <pre>
 <u>drawn summary 1:</u><br>
 <br>
-          |
-  variation TIntegratedLogger's API calls are writtent in the source.
-          .../...
+                     |
+  several TIntegratedLogger's API calls<br> 
+          are written in the source:
+                     |
+                  .../...
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents];
         (methEnterMethod)→
         (methValue\@integer)→  .  .  (TChannels; it goes below).  .  .>
         (methExitMethod)→
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents,lwDebug];
   (methSubEventBetweenEnterAndExitMethods\@boolean)→
+                  .../...
+                     |
 <br><br>
 <u>drawn summary 2:</u><br>
 <br>
