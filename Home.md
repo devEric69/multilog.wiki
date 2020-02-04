@@ -38,7 +38,7 @@ That's all there is to anderstand...
 <u>drawn summary 1:</u><br>
 <br>
                      |
-  several TIntegratedLogger's API calls<br> 
+  several TIntegratedLogger's API calls 
           are written in the source:
                      |
                   .../...
@@ -82,7 +82,8 @@ Here are some screenshots that illustrate the major features:
 • IPC (Inter Processes Calls):
 
  
-• the text log is also "thread safe", and separates the descrition of SQL Exceptions from the others, each group in its own text file.
+• the text log is also "thread safe", and separates the descrition of SQL Exceptions from the others, each group in its own text file:
+![multilog_doc/overwiewFiles/differenciedLog.png](https://github.com/devEric69/multilog/blob/master/multilog_doc/overwiewFiles/differenciedLog.png)
 
 • added possibility, to see the reasons for each logging: such a log line was added for [lwDebug, lwInfo] reasons; such another line was written for [lwError, lwIPC] reasons; the last one is a simple [lwWarning]; etc.
  
