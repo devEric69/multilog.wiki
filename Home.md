@@ -41,7 +41,7 @@ drawn summary 1:
           .../...
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents];
         (methEnterMethod)→
-        (methValue\@integer)→  .  .  .  .  .  .  .  (TChannels; it goes below).  .  .>
+        (methValue\@integer)→  .  .  (TChannels; it goes below).  .>
         (methExitMethod)→
 FsetFilterDynamic_ofWhatCanBeEffectivelyLogged:= [lwEvents,lwDebug];
   (methSubEventBetweenEnterAndExitMethods\@boolean)→
@@ -53,17 +53,15 @@ drawn summary 2:
 each message is multiplexed: it is sent by each existing display channel over time,
 on a display medium (TMemo □, TFileText ○,TLogTreeView ▶) where it is displayed:.
 
-                                     ------→                      ○ + □
-                                     |
-(TChannels; hereinafter) .  .  .  .  .>(methValue\@integer)--→    □
-                                     |
-                                     |
-                                     |
-                                     ------→                      ○
-                                     |
-                                     ------→                                                     ○ + ▶
-
-                                                                                  
+                                  ------→            ○ + □
+                                  |
+(TChannels; hereinafter).  .>(methValue\@integer)--→ □
+                                  |
+                                  |
+                                  |
+                                  ------→            ○
+                                  |
+                                  ------→            ○ + ▶
 
 </pre>
 
