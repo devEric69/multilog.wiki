@@ -33,7 +33,7 @@ of why one writes actually and sub-sequentially in the log (see FsetFilterDynami
 
 <br><br><br>
 <h3>Global explanation:</h3>
-Now, a method is chosen to log. A simple method: methInfo, methWarning, methError, ... For which purpose(s), classification group(s)?. At least, the simplest: lwInfo, or lwWarning, or lwError.
+Now, a method is chosen to log. A simple method: methInfo, methWarning, methError, ... For which purpose(s), classification group(s)?. At least, the simplest: lwInfo, or lwWarning, or lwError, or lwDebug.
 However, there can be several classification groups for the chosen method: (lwInfo, lwDebug), or (lwWarning, lwDebug), or (lwError, lwDebug). Or (lwInfo, lwDebug, lwIPC), or (lwWarning, lwDebug, lwIPC), or (lwError, lwDebug, lwIPC), and so on depending on how you analize things. 
 <span class="stabilo_gris">You can define yours, in multiuser*.inc.</span>
 Beware: a group like (lwInfo, lwWarning, lwError, lwDebug, lwIPC) seems to clever, for me anymay. It's up to you.
